@@ -1,6 +1,6 @@
-# Aula de Exemplo 2
+# Aula de exemplo 2
 
-Esta é outra aula de exemplo em português.
+Esta é mais uma aula de exemplo em inglês.
 
-Use este espaço para adicionar mais conteúdo de amostra, explicações ou exercícios para o seu curso.
+Utilize este espaço para acrescentar mais conteúdo de exemplo, explicações ou exercícios ao seu curso.
 

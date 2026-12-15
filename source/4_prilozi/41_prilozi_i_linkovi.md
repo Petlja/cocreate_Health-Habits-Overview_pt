@@ -1,65 +1,36 @@
-# Anexos
 
-## Perguntas para os alunos sobre a colaboração durante a realização da tarefa
+# Apêndice
 
-### Funcionamento do grupo (1–5)
-
-*(1 – discordo totalmente | 5 – concordo totalmente)*
-
-✔️ Todos os membros do grupo participaram ativamente na tarefa  
-✔️ Ouvimo-nos uns aos outros e respeitámos as ideias de todos  
-✔️ Dividimos as responsabilidades de forma equitativa  
-✔️ Tomámos as decisões juntos como equipa  
-✔️ Apoiámo-nos uns aos outros quando alguém precisou de ajuda  
-
-### A minha participação — perguntas para os alunos (1–5)
-
-*(1 – discordo totalmente | 5 – concordo totalmente)*
-
-✔️ Expressei as minhas ideias e opinião  
-✔️ Participei na criação das tabelas dinâmicas  
-✔️ Participei na criação dos gráficos  
-✔️ Participei na elaboração das conclusões  
-✔️ Participei na apresentação do nosso grupo  
-
-### Lista de verificação para professores sobre a colaboração durante a realização da tarefa
-
-✔️ todos os alunos têm um papel  
-✔️ existe acordo dentro do grupo  
-✔️ os alunos fundamentam as suas decisões  
-✔️ ajudam-se uns aos outros  
-✔️ utilizam a ferramenta digital de forma equilibrada
-
-### Sugestões de perguntas para o inquérito sobre hábitos saudáveis
+### Perguntas sugeridas para um inquérito sobre hábitos saudáveis
 
 (**NOTA: O inquérito deve ser totalmente ANÓNIMO!**)
 
-- Sexo
-- Em que ano escolar estás?
-- Quantas horas dormes em média por noite?
-- Quão descansado/a te sentes durante o dia? (1-5)
-- Quanto tempo por dia usas o telemóvel?
-- Quantas horas no total passas a olhar para ecrãs durante o dia? (TV + computador + telemóvel, indica o número de horas)
-- Quando usas mais frequentemente o telemóvel?
-- Para que usas mais frequentemente o telemóvel?
-- Praticas desporto / exercitas-te regularmente?
-- Se te exercitas, quantas horas? (indica o número de horas por semana)
+- Género
+- Em que ano estás?
+- Quantas horas dormes, em média, por noite?
+- Quanto descansado te sentes durante o dia? (1-5)
+- Quanto tempo utilizas o telefone por dia?
+- Quantas horas, no total, passas a olhar para um ecrã durante o dia? (TV + computador + telefone; indica o número de horas)
+- Quando utilizas mais frequentemente o telefone?
+- Para que utilizas mais frequentemente o telefone?
+- Praticas desporto ou exercício físico regularmente?
+- Se praticas exercício, quantas horas? (indica o número de horas por semana)
 - Como te deslocas mais frequentemente durante o dia?
 - Com que frequência andas de bicicleta? (indica o número de vezes por semana)
-- Quanto tempo te moves por dia? (indica o número de minutos)
-- Tomas pequeno-almoço regularmente?
+- Quanto te movimentas diariamente? (indica o número de minutos)
+- Tomas o pequeno-almoço regularmente?
 - Tens um animal de estimação?
-- Quantas porções de fruta comes em média por semana?
-- Com que frequência comes doces ou snacks? (indica o número de vezes por semana)
-- Quanta água bebes por dia? (em litros)
+- Quantas porções de fruta comes, em média, por semana?
+- Com que frequência comes doces ou petiscos? (indica o número de vezes por semana)
+- Quanta água bebes diariamente? (em litros)
 - Com que frequência ris? (1-5)
-- Como avaliarias o teu estado de espírito mais frequente? (1-5)
-- Com que frequência te encontras com amigos fora da escola? (1-5)
+- Como classificarias o teu estado de espírito mais comum? (1-5)
+- Encontras-te frequentemente com amigos fora da escola? (1-5)
 - Que hábito gostarias mais de melhorar?
-- Quão importante consideras para uma vida saudável e de maior qualidade [dormir o suficiente]? (1-5)
-- Quão importante consideras para uma vida saudável e de maior qualidade [menos tempo no telemóvel]? (1-5)
-- Quão importante consideras para uma vida saudável e de maior qualidade [alimentação saudável]? (1-5)
-- Quão importante consideras para uma vida saudável e de maior qualidade [atividade física regular]? (1-5)
-- Quão importante consideras para uma vida saudável e de maior qualidade [bom humor]? (1-5)
-- Passas muito tempo na natureza?
+- Quanto consideras importante [dormir o suficiente] para uma vida saudável e com melhor qualidade? (1-5)
+- Quanto consideras importante [passar menos tempo ao telefone] para uma vida saudável e com melhor qualidade? (1-5)
+- Quanto consideras importante [uma alimentação saudável] para uma vida saudável e com melhor qualidade? (1-5)
+- Quanto consideras importante [a prática regular de atividade física] para uma vida saudável e com melhor qualidade? (1-5)
+- Quanto consideras importante [ter um bom estado de espírito] para uma vida saudável e com melhor qualidade? (1-5)
+- Passas frequentemente tempo na natureza?
 

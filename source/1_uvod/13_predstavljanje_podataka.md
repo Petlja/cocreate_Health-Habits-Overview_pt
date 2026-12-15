@@ -1,47 +1,47 @@
-# Apresentação de Dados
+# Apresentação de dados
 
-## Tabela simples
+## Tabela comum
 
-A forma mais simples de organizar e apresentar dados é através de uma **tabela**.
-As linhas representam itens individuais (por exemplo, produtos, funcionários ou meses) e as colunas as suas características (quantidade vendida, receita gerada, etc.).
+A forma mais simples de organizar e apresentar dados é utilizar uma **tabela**.
+As linhas representam itens individuais (por exemplo, produtos, funcionários ou meses), e as colunas representam os seus atributos (quantidade vendida, receita, etc.).
 
 As tabelas são especialmente úteis quando:
 
-- queremos apresentar valores precisos,
+- queremos apresentar valores exatos,
 
 - comparamos várias categorias ao mesmo tempo,
 
 - procuramos um dado específico.
 
-Tomemos como exemplo uma pequena empresa que vende material escolar. No final da semana, foi elaborada uma tabela com a quantidade vendida de cadernos, lápis, mochilas e réguas. Enquanto esses dados são apenas recibos individuais, é difícil ter uma noção das vendas. Mas quando os somamos e apresentamos numa tabela, facilmente chegamos à conclusão de qual produto se vende mais e qual se vende menos.
+Tomemos como exemplo uma pequena empresa que vende artigos escolares. No final da semana, é criada uma tabela que mostra quantos cadernos, lápis, mochilas e réguas foram vendidos. Embora estes dados sejam apenas recibos individuais, é difícil ter uma ideia das vendas. Porém, quando os somamos e apresentamos numa tabela, é fácil concluir qual é o produto mais vendido e o menos vendido.
 
-Por exemplo: foram vendidos 140 cadernos, 113 lápis, 20 mochilas e 21 réguas. Tudo fica claro e organizado num só lugar.
+Por exemplo: foram vendidos 140 cadernos, 113 lápis, 20 mochilas e 21 réguas. Tudo é claro e fácil de consultar num só lugar.
 
-![Tabela simples](images/table_sr.png)
+![Tabela comum](images/table_sr.png)
 
-## Gráficos — dados que se veem
+## Gráficos — dados que podemos ver
 
-Embora uma tabela contenha números exatos, compreendemos os dados muito mais rapidamente quando os apresentamos como um **gráfico**.
+Embora uma tabela contenha números exatos, compreendemos os dados muito mais rapidamente quando os apresentamos num **gráfico**.
 
-Distinguimos vários tipos de gráficos. Os mais básicos e utilizados são:
+Existem vários tipos de gráficos. Os principais e mais utilizados são:
 
-- **Gráfico de barras** (*column chart*) permite-nos identificar imediatamente qual o produto mais vendido.
+- o **gráfico de colunas** permite ver imediatamente qual é o produto mais vendido;
 
-- **Gráfico circular (pizza)** (*pie chart*) mostra qual é a quota de cada produto no total das vendas.
+- o **gráfico circular** mostra a proporção de cada produto nas vendas totais;
 
-- **Gráfico de linhas** (*line chart*) seria utilizado quando quiséssemos acompanhar como as vendas foram mudando de semana em semana ou de mês em mês.
+- o **gráfico de linhas** é utilizado quando queremos acompanhar as alterações das vendas de semana para semana ou de mês para mês.
 
 ![Gráficos](images/graph_sr.png)
 
 ```{infonote}
-**Comparação de categorias → gráfico de barras**
+**Comparação entre categorias → gráfico de colunas**
 
-**Parte em relação ao todo → gráfico circular**
+**Proporção de cada parte no todo → gráfico circular**
 
-**Variação ao longo do tempo → gráfico de linhas**
+**Alteração ao longo do tempo → gráfico de linhas**
 ```
 
-**Se não tiver a certeza — o gráfico de barras é quase sempre uma boa escolha!**
+**Se não tiver a certeza, o gráfico de colunas é quase sempre uma boa escolha!**
 
 
 

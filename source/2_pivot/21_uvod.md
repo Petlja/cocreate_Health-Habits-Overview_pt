@@ -1,26 +1,26 @@
-# Tabelas Dinâmicas
+# Tabelas dinâmicas
 
-A tabela dinâmica é uma das ferramentas mais importantes para análise de dados em programas como o *Microsoft Excel* e o *Google Sheets*. Ela permite "girar" (pivot = girar) os mesmos dados e organizá-los de diferentes perspectivas, dependendo do que queremos descobrir.
+Uma tabela dinâmica é uma das ferramentas mais importantes para a análise de dados em programas como o *Microsoft Excel* e o *Google Sheets*. Permite "rodar" os mesmos dados (pivot = rodar) e apresentá-los de diferentes perspetivas, dependendo do que queremos descobrir.
 
 ```{infonote}
-No basquetebol, o pivot é o jogador que mantém um pé fixo no chão e, rodando o corpo, pode passar a bola em diferentes direções. De forma semelhante, a tabela dinâmica usa os mesmos dados, mas os "gira" e reorganiza para que possamos vê-los de diferentes ângulos, dependendo do que queremos aprender.
+No basquetebol, o pivot é um jogador que mantém um pé no lugar e roda o corpo para passar a bola em diferentes direções. Da mesma forma, uma tabela dinâmica utiliza os mesmos dados, mas "roda-os" e reorganiza-os para os vermos de diferentes ângulos, dependendo do que queremos aprender.
 ```
-Uma funcionária de uma frutaria registra diariamente cada venda numa tabela. Para cada compra, anotou os seguintes dados:
+Uma funcionária numa loja de fruta regista todas as vendas numa tabela todos os dias. Para cada compra, anota os seguintes dados:
 
-![Tabela - venda de frutas](images/table2_sr.png)
+![Tabela — vendas de fruta](images/table2_sr.png)
 
-Estes são dados brutos. A partir deles, não podemos obter imediatamente a resposta a perguntas como *Qual fruta se vende mais?* ou *Os clientes pagam mais frequentemente em dinheiro ou com cartão?*
+Estes são dados não tratados. A partir deles, não conseguimos obter imediatamente respostas a perguntas como, por exemplo, *Qual é a fruta mais vendida?* ou *Os clientes pagam mais frequentemente em dinheiro ou com cartão?*
 
-## Diferença entre uma tabela simples e uma tabela dinâmica
+## Diferença entre uma tabela comum e uma tabela dinâmica
 
-Numa tabela simples podemos ver cada venda individual, mas se quisermos saber, por exemplo, a quantidade total de cada tipo de fruta vendida, teríamos de encontrar manualmente todas as linhas com maçãs e somá-las, depois bananas, depois laranjas... Com um número maior de linhas, isto leva tempo e é fácil cometer erros.
+Numa tabela comum, podemos ver cada venda individual, mas, se quisermos saber, por exemplo, a quantidade total vendida de cada tipo de fruta, teríamos de procurar manualmente todas as linhas com maçãs e somar as quantidades, depois as bananas, depois as laranjas... Com um número maior de linhas, isto demora tempo e é fácil cometer erros.
 
-**A tabela dinâmica organiza e soma os dados automaticamente.** Por exemplo:
+**Uma tabela dinâmica organiza e soma automaticamente os dados.** Por exemplo:
 
-![Tabela dinâmica - venda de frutas](images/table3_sr.png)
+![Tabela dinâmica — vendas de fruta](images/table3_sr.png)
 
-Esta apresentação permite ver os resultados imediatamente, sem somar manualmente e sem fórmulas.
+Este tipo de apresentação permite ver imediatamente os resultados, sem somas manuais e sem fórmulas.
 
 ```{infonote}
-A tabela simples apresenta dados individuais. A tabela dinâmica apresenta uma visão geral e permite a análise.
+Uma tabela comum apresenta dados individuais. Uma tabela dinâmica apresenta o respetivo resumo e permite a análise.
 ```
